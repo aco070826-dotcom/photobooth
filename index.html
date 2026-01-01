@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Photobooth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Online Photobooth</h1>
+
+<video id="video" autoplay></video>
+<canvas id="canvas"></canvas>
+
+<div class="buttons">
+  <button onclick="startCamera()">Start Camera</button>
+  <button onclick="capture()">Capture</button>
+  <button onclick="download()">Download</button>
+</div>
+
+<div class="filters">
+  <button onclick="setFilter('none')">Normal</button>
+  <button onclick="setFilter('grayscale(100%)')">B&W</button>
+  <button onclick="setFilter('sepia(100%)')">Vintage</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
